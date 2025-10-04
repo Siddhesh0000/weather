@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Search, MapPin, Heart, Sun, Cloud, CloudRain, CloudSnow, Wind, Thermometer, Droplets, Eye, Gauge } from 'lucide-react';
 
 // Replace with your actual API key
-const API_KEY = "1522b012b328e41cd6d9e6862a40bdac";
+const API_KEY = import.meta.env.VITE_API_KEY;
 
 export default function App() {
   const [city, setCity] = useState("");
