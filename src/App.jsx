@@ -19,7 +19,7 @@ export default function App() {
     const savedFavorites = localStorage.getItem('weatherFavorites');
     const savedRecent = localStorage.getItem('recentSearches');
     
-    if (savedFavorites) setFavorites(JSON.parse(savedFavorites));
+    if (savedFavorites) setFavorites(JSON.parse(savedFavorites));   
     if (savedRecent) setRecentSearches(JSON.parse(savedRecent));
     
     // Get user's location on app load
